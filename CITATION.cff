@@ -1,9 +1,5 @@
 # NOTE FOR THE MAINTAINER
-# 1. After tagging release v1.0.1 (which contains the corrected cRp2 calculation),
-#    update "version", "date-released" and "doi" below with the version-specific
-#    Zenodo DOI of that release, not the concept DOI.
-# 2. Fill in the two missing ORCID identifiers.
-# 3. Once the Application Note is published, uncomment the "preferred-citation"
+# 1. Once the Application Note is published, uncomment the "preferred-citation"
 #    block at the end and complete it. GitHub's "Cite this repository" button
 #    will then offer the article instead of the software record.
 cff-version: 1.2.0
@@ -11,7 +7,7 @@ message: "If you use KhemSAR in your research, please cite both the software (be
 title: "KhemSAR: An Open-Source Platform for OECD-Aligned QSAR Validation, Mechanistic SAR Interpretation and Bioisosteric De Novo Design"
 type: software
 version: "1.0.1"
-doi: "10.5281/zenodo.24318136"
+doi: "10.5281/zenodo.24308701"
 date-released: "2026-11-17"
 license: MIT
 repository-code: "https://github.com/Sbolivar16/KhemSAR"
@@ -23,12 +19,16 @@ authors:
     affiliation: "Master's Programme in Biotechnology, Universidad Libre, Puerto Colombia 080007, Colombia"
   - family-names: "Navarro"
     given-names: "Richard"
-    # orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"
+    orcid: "https://orcid.org/0009-0006-2045-2794"
     affiliation: "Universidad del Atlántico, Facultad de Ciencias Básicas, Departamento de Química, Puerto Colombia, Atlántico, Colombia"
   - family-names: "España Puccini"
     given-names: "Pierine"
-    # orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"
+    orcid: "https://orcid.org/0000-0001-6276-4338"
     affiliation: "IMB-Research Group in Medicine and Biotechnology, Universidad Libre, Puerto Colombia 080007, Colombia"
+  - family-names: "Rosales Hurtado"
+    given-names: "Juan José"
+    orcid: "https://orcid.org/0000-0001-5053-1916"
+    affiliation: "Laboratorio de Biología Celular y Molecular, Instituto de Investigaciones Biomédicas BIOMED, Pontificia Universidad Católica Argentina (UCA), Buenos Aires, Argentina"
 keywords:
   - QSAR
   - SAR
@@ -61,8 +61,11 @@ abstract: >-
 #       given-names: "Richard"
 #     - family-names: "España Puccini"
 #       given-names: "Pierine"
+#     - family-names: "Rosales Hurtado"
+#       given-names: "Juan José"
 #   journal: "Molecular Informatics"
 #   year: 2026
 #   volume: 0
 #   start: 0
 #   doi: "10.1002/minf.XXXXXXXXX"
+
